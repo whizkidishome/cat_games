@@ -1,0 +1,3 @@
+# created 30th november 26. keeps python cache files out of git. reason: first push to github.
+__pycache__/
+*.pyc
