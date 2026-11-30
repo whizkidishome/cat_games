@@ -1,0 +1,2 @@
+# created 30th november 26. python packages needed to run cat_ball.py. reason: so others can pip install -r requirements.txt.
+pygame-ce>=2.5.8
